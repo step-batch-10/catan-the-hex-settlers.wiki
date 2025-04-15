@@ -1,5 +1,3 @@
-# Game Rules
-
 ## 🏝️ Goal of the Game
 Be the first player to reach 10 Victory Points.
 
