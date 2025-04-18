@@ -44,4 +44,4 @@
 ![othersTrading](images/othersTrading.png)
 
 ## playing-dev
-![playing-dev](images/playing-dev.png
+![playing-dev](images/playing-dev.png)
