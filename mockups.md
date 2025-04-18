@@ -1,3 +1,7 @@
+
+## game-page
+![game-page](images/game-page.png)
+
 ## build-expand
 ![build-expand](images/build-expand.png)
 
@@ -13,8 +17,6 @@
 ## expectingCounterOffer
 ![expectingCounterOffer](images/expectingCounterOffer.png)
 
-## game-page
-![game-page](images/game-page.png)
 
 ## initatingTradeWithPlayers
 ![initatingTradeWithPlayers](images/initatingTradeWithPlayers.png)
