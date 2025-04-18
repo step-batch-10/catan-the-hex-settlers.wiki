@@ -27,20 +27,21 @@
 ## maritimeTrade
 ![maritimeTrade](images/maritimeTrade.png)
 
-## myFirstRoad
-![myFirstRoad](images/myFirstRoad.png)
-
 ## myFirstSettlement
 ![myFirstSettlement](images/myFirstSettlement.png)
+
+## myFirstRoad
+![myFirstRoad](images/myFirstRoad.png)
 
 ## otherPlayer-turn
 ![otherPlayer-turn](images/otherPlayer-turn.png)
 
+## othersFirstSettlement
+![othersFirstSettlement](images/othersFirstSettlement.png)
+
 ## othersFirstRoad
 ![othersFirstRoad](images/othersFirstRoad.png)
 
-## othersFirstSettlement
-![othersFirstSettlement](images/othersFirstSettlement.png)
 
 ## othersTrading
 ![othersTrading](images/othersTrading.png)
