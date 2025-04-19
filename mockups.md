@@ -1,5 +1,9 @@
 ## game-page
 ![game-page](images/game-page.png)
+
+## expanded-devs
+![expanded-devs](images/expanded-devs.png)
+
 ## intialPlacement
 ![intialPlacement](images/intialPlacement.png)
 
@@ -18,11 +22,17 @@
 ## othersFirstRoad
 ![othersFirstRoad](images/othersFirstRoad.png)
 
+## playing-dev
+![playing-dev](images/playing-dev.png)
+
 ## build-expand
 ![build-expand](images/build-expand.png)
 
 ## buy-dev-card-expand
 ![buy-dev-card-expand](images/buy-dev-card-expand.png)
+
+## initatingTradeWithPlayers
+![initatingTradeWithPlayers](images/initatingTradeWithPlayers.png)
 
 ## counterOffer
 ![counterOffer](images/counterOffer.png)
@@ -30,17 +40,8 @@
 ## expectingCounterOffer
 ![expectingCounterOffer](images/expectingCounterOffer.png)
 
-## expanded-devs
-![expanded-devs](images/expanded-devs.png)
-
-## initatingTradeWithPlayers
-![initatingTradeWithPlayers](images/initatingTradeWithPlayers.png)
-
 ## maritimeTrade
 ![maritimeTrade](images/maritimeTrade.png)
 
 ## othersTrading
 ![othersTrading](images/othersTrading.png)
-
-## playing-dev
-![playing-dev](images/playing-dev.png)
