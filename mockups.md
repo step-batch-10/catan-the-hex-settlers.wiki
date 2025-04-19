@@ -34,11 +34,11 @@
 ## initatingTradeWithPlayers
 ![initatingTradeWithPlayers](images/initatingTradeWithPlayers.png)
 
-## counterOffer
-![counterOffer](images/counterOffer.png)
-
 ## expectingCounterOffer
 ![expectingCounterOffer](images/expectingCounterOffer.png)
+
+## counterOffer
+![counterOffer](images/counterOffer.png)
 
 ## maritimeTrade
 ![maritimeTrade](images/maritimeTrade.png)
