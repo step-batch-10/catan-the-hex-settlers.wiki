@@ -31,6 +31,8 @@
 ## buy-dev-card-expand
 ![buy-dev-card-expand](images/buy-dev-card-expand.png)
 
+![something](Screenshot 2025-04-21 at 10.33.42 AM)
+
 ## initatingTradeWithPlayers
 ![initatingTradeWithPlayers](images/initatingTradeWithPlayers.png)
 
